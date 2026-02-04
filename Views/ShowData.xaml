@@ -8,7 +8,10 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="ShowData">
 
-    <Grid>
-        <DataGrid x:Name="dataGrid1"/>
+    <Grid Margin="-12,10,0,0">
+        <DataGrid x:Name="dataGrid1" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="96,75,96,139"/>
+        <Button x:Name="authors" Content="authors" HorizontalAlignment="Left" Margin="223,322,0,0" VerticalAlignment="Top" Height="21" Width="88" Click="authors_Click"/>
+        <Button x:Name="books" Content="books" HorizontalAlignment="Center" Margin="0,319,0,0" VerticalAlignment="Top" Height="27" Width="88" Click="books_Click"/>
+        <Button x:Name="categories" Content="categories" HorizontalAlignment="Left" Margin="68,316,0,0" VerticalAlignment="Top" Height="30" Width="89" Click="categories_Click"/>
     </Grid>
 </Page>

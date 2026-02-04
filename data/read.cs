@@ -9,19 +9,32 @@ namespace LibraryGUI.data
 {
     internal class Read
     {
-        public List<Authors> Readauthours()
+        public List<Authors> Readauthors()
         {
-            try
+
+            using (var context = new librarydbContext())
             {
-                using (var context = new Models.librarydbContext())
-                {
-                    var users = context.Authors.ToList();
-                    return users;
-                }
+                var users = context.Authors.ToList();
+                return users;
             }
-            catch (Exception)
+        }
+
+        public List<Books> ReadBooks()
+        {
+            using (var context = new librarydbContext())
             {
-                return null;
+                var books = context.Books.ToList();
+                return books;
+            }
+        }
+
+        public List<Categories> Readcategories()
+        {
+            using (var context = new librarydbContext())
+            {
+                var categories = context.Categories.ToList();
+                return categories;
+
             }
         }
     }

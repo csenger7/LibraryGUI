@@ -22,11 +22,26 @@ namespace LibraryGUI.Views
     public partial class ShowData : Page
     {
 
-        Read read = new Read();
+        Read Read = new Read();
         public ShowData()
         {
             InitializeComponent();
-            dataGrid1.ItemsSource = read.Readauthours();
+        }
+
+        private void authors_Click(object sender, RoutedEventArgs e)
+        {
+            dataGrid1.ItemsSource = Read.Readauthors();
+        }
+
+        private void books_Click(object sender, RoutedEventArgs e)
+        {
+            dataGrid1.ItemsSource = Read.ReadBooks();
+        }
+
+        private void categories_Click(object sender, RoutedEventArgs e)
+        {
+            dataGrid1.ItemsSource = Read.Readcategories();
         }
     }
 }
+

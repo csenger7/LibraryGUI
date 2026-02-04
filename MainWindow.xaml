@@ -7,6 +7,15 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        
+        <Menu Margin="0,0,0,387">
+            <MenuItem Header="Read">
+                <MenuItem Header="Authors"/>
+                <MenuItem Header="Books"/>
+                <MenuItem Header="Categories" />
+            </MenuItem>
+        </Menu>
+        <Grid>
+            <Frame x:Name="MainPage"/>
+        </Grid>
     </Grid>
 </Window>
